@@ -95,8 +95,8 @@ resource "azurerm_mssql_firewall_rule" "firewall_rule" {
 }
 
 resource "azurerm_app_service_source_control" "github" {
-  app_id   = azurerm_linux_web_app.alwa.id
-  repo_url = var.github_repo_url
-  branch   = var.github_branch
+  app_id                 = azurerm_linux_web_app.alwa.id
+  repo_url               = var.github_repo_url
+  branch                 = var.github_branch
   use_manual_integration = true
 }
