@@ -50,6 +50,11 @@ jobs:
     - name: Checkout the repository
       uses: actions/checkout@v4 
 
+    - name: Login to Azire CLI
+      uses: azure/login@v1
+      with:
+        creds: ${{ secrets.AZURE_CREDENTIALS }}
+
     - name: Download Terraform Plan
       uses: actions/download-artifact@v7
       with:
@@ -57,7 +62,6 @@ jobs:
 
     - name: Setup Terraform
       uses: hashicorp/setup-terraform@v1
-
 
     - name: Terraform Apply
       run: terraform apply -auto-approve tfplan
