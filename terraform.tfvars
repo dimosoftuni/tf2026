@@ -1,0 +1,13 @@
+resource_group_name     = "ContactBookRG"
+resource_group_location = "France Central"
+app_service_plan_name   = "ContactBookASP"
+app_service_plan_sku    = "F1"
+app_service_name        = "ContactBookWebApp"
+sql_server_name         = "mssqlserver"
+sql_database_name       = "contactbookdb"
+sql_admin_username      = "missadministrator"
+sql_admin_password      = "thisIsKat11"
+sql_firewall_rule_name  = "FirewallRule1"
+github_repo_url         = "https://github.com/dimosoftuni/tb2026"
+github_branch           = "main"
+always_on               = false
